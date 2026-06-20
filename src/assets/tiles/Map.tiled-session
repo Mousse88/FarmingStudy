@@ -1,0 +1,121 @@
+{
+    "activeFile": "map.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "Tous les Fichiers (*)",
+    "fileStates": {
+        "animationBee.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationDuck.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationFrog.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationGrass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationMushroom.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationSmoke.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "animationWater.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "bush.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "cropArea.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "decoration.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "fence.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "flower.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "grass.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "lawnEdge.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "map.tmx": {
+            "scale": 1.4178749999999998,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 559.6403067971438,
+                "y": 286.34400070528085
+            }
+        },
+        "paving.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "planting.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "shed.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "torch.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "tree.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/samue/Desktop/ToutIci/2_Ecole/5 - Développeur Web/Année 2/Atelier Développement Web/JeuFarming/Farming_Examen_ADW/src/assets/tiles",
+    "map.height": 35,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 50,
+    "openFiles": [
+        "map.tmx"
+    ],
+    "project": "Map.tiled-project",
+    "recentFiles": [
+        "map.tmx",
+        "tree.tsx",
+        "torch.tsx",
+        "shed.tsx",
+        "planting.tsx",
+        "paving.tsx",
+        "lawnEdge.tsx",
+        "grass.tsx",
+        "flower.tsx",
+        "fence.tsx",
+        "decoration.tsx",
+        "cropArea.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
