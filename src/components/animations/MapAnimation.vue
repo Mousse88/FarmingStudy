@@ -12,6 +12,7 @@
 // onMounted : démarre le timer quand le composant est dans le DOM
 // onUnmounted: nettoie le timer quand le composant est détruit → évite les fuites mémoire
 // ref       : variable réactive pour la frame courante
+
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 // CSSProperties : type Vue pour que TypeScript vérifie que getStyle()
