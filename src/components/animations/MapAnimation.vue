@@ -16,6 +16,7 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 // CSSProperties : type Vue pour que TypeScript vérifie que getStyle()
 // retourne des propriétés CSS valides (notamment imageRendering)
+
 import type { CSSProperties } from 'vue'
 
 // Le JSON exporté depuis Tiled.
